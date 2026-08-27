@@ -1,0 +1,11 @@
+# Salesforce
+.sfdx/
+.sf/
+.vscode/
+
+# Node/React
+node_modules/
+.env
+
+# OS
+.DS_Store

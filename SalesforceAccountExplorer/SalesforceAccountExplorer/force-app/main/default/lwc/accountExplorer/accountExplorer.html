@@ -1,0 +1,39 @@
+<template>
+    <lightning-card title="Account Explorer" icon-name="standard:account">
+        <div class="slds-p-around_medium">
+            
+            <lightning-input 
+                type="search" 
+                label="Search Accounts" 
+                onchange={handleSearch} 
+                class="slds-m-bottom_medium">
+            </lightning-input>
+
+            <!-- Si ya llegaron los datos de Apex -->
+            <template lwc:if={accounts}>
+                <!-- Si hay cuentas en la lista -->
+                <template lwc:if={hasAccounts}>
+                    <lightning-datatable
+                        key-field="Id"
+                        data={accounts}
+                        columns={columns}>
+                    </lightning-datatable>
+                </template>
+                <!-- Estado Vacío (Empty State): La lista está vacía -->
+                <template lwc:else>
+                    <div class="slds-align_absolute-center slds-p-around_medium">
+                        <p class="slds-text-color_weak">No se encontraron cuentas que coincidan con tu búsqueda.</p>
+                    </div>
+                </template>
+            </template>
+
+            <!-- Estado de Carga (Loading State): Mientras los datos van en camino -->
+            <template lwc:else>
+                <div class="slds-is-relative slds-p-around_large">
+                    <lightning-spinner alternative-text="Cargando cuentas..." size="medium"></lightning-spinner>
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

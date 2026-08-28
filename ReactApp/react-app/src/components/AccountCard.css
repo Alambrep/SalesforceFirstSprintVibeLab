@@ -1,0 +1,53 @@
+.account-card {
+  background-color: var(--card-bg);
+  border-radius: var(--border-radius);
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.account-card:hover {
+  transform: translateY(-4px); /* Se eleva ligeramente al pasar el mouse */
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.account-name {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text-main);
+  letter-spacing: -0.01em;
+}
+
+.account-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.account-details p {
+  margin: 0;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between; /* Etiqueta a la izquierda, valor a la derecha */
+  align-items: center;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 8px;
+}
+
+.account-details p:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.account-details span {
+  color: var(--text-muted);
+}
+
+.account-details strong {
+  color: var(--text-main);
+  font-weight: 500;
+}

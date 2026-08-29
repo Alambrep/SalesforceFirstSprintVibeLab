@@ -17,7 +17,7 @@ This repository contains the individual deliverables for the SF Vibe Lab sprint.
 * Features a modern, minimalist UI with glassmorphism effects and fully implemented empty states based on Nielsen's usability heuristics.
 
 ## Demo Video
-[Click here to watch the Project Demo on YouTube](https://youtu.be/v4gSDcBZIZ4)
+[Click here to watch the Project Demo](./Media/demo-video.mp4)
 
 ## How to Install and Run
 
